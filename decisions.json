@@ -1,0 +1,459 @@
+{
+  "total": 6000000,
+  "currency": "USD",
+  "thresholds_cents": [
+    0,
+    1000,
+    2500,
+    5000
+  ],
+  "counts": {
+    "All": 6000000,
+    "Wire": 1500011,
+    "Custody": 1499947,
+    "Service": 1499777,
+    "Processing": 1500265
+  },
+  "scenarios": {
+    "All": {
+      "0": {
+        "review": 227901,
+        "over": 119821,
+        "under": 108080,
+        "absolute_cents": 656405395,
+        "net_cents": 397544713
+      },
+      "1000": {
+        "review": 172858,
+        "over": 109234,
+        "under": 63624,
+        "absolute_cents": 625364164,
+        "net_cents": 415527410
+      },
+      "2500": {
+        "review": 86181,
+        "over": 86181,
+        "under": 0,
+        "absolute_cents": 480087635,
+        "net_cents": 480087635
+      },
+      "5000": {
+        "review": 49729,
+        "over": 49729,
+        "under": 0,
+        "absolute_cents": 344152352,
+        "net_cents": 344152352
+      }
+    },
+    "Wire": {
+      "0": {
+        "review": 57241,
+        "over": 29930,
+        "under": 27311,
+        "absolute_cents": 161233214,
+        "net_cents": 95533204
+      },
+      "1000": {
+        "review": 43244,
+        "over": 27087,
+        "under": 16157,
+        "absolute_cents": 153348017,
+        "net_cents": 99911993
+      },
+      "2500": {
+        "review": 21028,
+        "over": 21028,
+        "under": 0,
+        "absolute_cents": 116011811,
+        "net_cents": 116011811
+      },
+      "5000": {
+        "review": 12076,
+        "over": 12076,
+        "under": 0,
+        "absolute_cents": 82774935,
+        "net_cents": 82774935
+      }
+    },
+    "Custody": {
+      "0": {
+        "review": 56841,
+        "over": 30037,
+        "under": 26804,
+        "absolute_cents": 163003040,
+        "net_cents": 99239808
+      },
+      "1000": {
+        "review": 43049,
+        "over": 27404,
+        "under": 15645,
+        "absolute_cents": 155223486,
+        "net_cents": 103747332
+      },
+      "2500": {
+        "review": 21577,
+        "over": 21577,
+        "under": 0,
+        "absolute_cents": 119304030,
+        "net_cents": 119304030
+      },
+      "5000": {
+        "review": 12309,
+        "over": 12309,
+        "under": 0,
+        "absolute_cents": 84847487,
+        "net_cents": 84847487
+      }
+    },
+    "Service": {
+      "0": {
+        "review": 56775,
+        "over": 29788,
+        "under": 26987,
+        "absolute_cents": 164178621,
+        "net_cents": 99598295
+      },
+      "1000": {
+        "review": 43080,
+        "over": 27233,
+        "under": 15847,
+        "absolute_cents": 156479725,
+        "net_cents": 104170553
+      },
+      "2500": {
+        "review": 21653,
+        "over": 21653,
+        "under": 0,
+        "absolute_cents": 120555640,
+        "net_cents": 120555640
+      },
+      "5000": {
+        "review": 12417,
+        "over": 12417,
+        "under": 0,
+        "absolute_cents": 86036302,
+        "net_cents": 86036302
+      }
+    },
+    "Processing": {
+      "0": {
+        "review": 57044,
+        "over": 30066,
+        "under": 26978,
+        "absolute_cents": 167990520,
+        "net_cents": 103173406
+      },
+      "1000": {
+        "review": 43485,
+        "over": 27510,
+        "under": 15975,
+        "absolute_cents": 160312936,
+        "net_cents": 107697532
+      },
+      "2500": {
+        "review": 21923,
+        "over": 21923,
+        "under": 0,
+        "absolute_cents": 124216154,
+        "net_cents": 124216154
+      },
+      "5000": {
+        "review": 12927,
+        "over": 12927,
+        "under": 0,
+        "absolute_cents": 90493628,
+        "net_cents": 90493628
+      }
+    }
+  },
+  "examples": [
+    {
+      "line_id": 6,
+      "service": "Custody",
+      "account": 10362,
+      "day": 186,
+      "list_cents": 20963,
+      "waiver_cents": 0,
+      "posted_cents": 20520
+    },
+    {
+      "line_id": 65,
+      "service": "Custody",
+      "account": 45363,
+      "day": 337,
+      "list_cents": 19973,
+      "waiver_cents": 0,
+      "posted_cents": 21118
+    },
+    {
+      "line_id": 124,
+      "service": "Wire",
+      "account": 8357,
+      "day": 108,
+      "list_cents": 7714,
+      "waiver_cents": 0,
+      "posted_cents": 9345
+    },
+    {
+      "line_id": 135,
+      "service": "Custody",
+      "account": 16348,
+      "day": 299,
+      "list_cents": 16996,
+      "waiver_cents": 3909,
+      "posted_cents": 10858
+    },
+    {
+      "line_id": 194,
+      "service": "Service",
+      "account": 51333,
+      "day": 69,
+      "list_cents": 17222,
+      "waiver_cents": 3099,
+      "posted_cents": 18235
+    },
+    {
+      "line_id": 205,
+      "service": "Custody",
+      "account": 67379,
+      "day": 359,
+      "list_cents": 5927,
+      "waiver_cents": 0,
+      "posted_cents": 3867
+    },
+    {
+      "line_id": 253,
+      "service": "Service",
+      "account": 22322,
+      "day": 300,
+      "list_cents": 16198,
+      "waiver_cents": 0,
+      "posted_cents": 20810
+    },
+    {
+      "line_id": 264,
+      "service": "Custody",
+      "account": 30330,
+      "day": 143,
+      "list_cents": 22899,
+      "waiver_cents": 0,
+      "posted_cents": 22224
+    },
+    {
+      "line_id": 275,
+      "service": "Service",
+      "account": 38409,
+      "day": 318,
+      "list_cents": 14291,
+      "waiver_cents": 0,
+      "posted_cents": 13461
+    },
+    {
+      "line_id": 312,
+      "service": "Service",
+      "account": 57365,
+      "day": 48,
+      "list_cents": 15266,
+      "waiver_cents": 0,
+      "posted_cents": 20478
+    },
+    {
+      "line_id": 323,
+      "service": "Processing",
+      "account": 65332,
+      "day": 295,
+      "list_cents": 24506,
+      "waiver_cents": 0,
+      "posted_cents": 28620
+    },
+    {
+      "line_id": 334,
+      "service": "Processing",
+      "account": 1411,
+      "day": 89,
+      "list_cents": 22424,
+      "waiver_cents": 0,
+      "posted_cents": 20796
+    },
+    {
+      "line_id": 371,
+      "service": "Wire",
+      "account": 20311,
+      "day": 192,
+      "list_cents": 11641,
+      "waiver_cents": 2444,
+      "posted_cents": 11641
+    },
+    {
+      "line_id": 393,
+      "service": "Processing",
+      "account": 36414,
+      "day": 226,
+      "list_cents": 21562,
+      "waiver_cents": 6037,
+      "posted_cents": 22227
+    },
+    {
+      "line_id": 441,
+      "service": "Wire",
+      "account": 63301,
+      "day": 223,
+      "list_cents": 8713,
+      "waiver_cents": 3310,
+      "posted_cents": 8713
+    },
+    {
+      "line_id": 452,
+      "service": "Service",
+      "account": 7395,
+      "day": 360,
+      "list_cents": 19190,
+      "waiver_cents": 7484,
+      "posted_cents": 10691
+    },
+    {
+      "line_id": 500,
+      "service": "Processing",
+      "account": 34278,
+      "day": 353,
+      "list_cents": 11309,
+      "waiver_cents": 4862,
+      "posted_cents": 6676
+    },
+    {
+      "line_id": 511,
+      "service": "Wire",
+      "account": 42383,
+      "day": 222,
+      "list_cents": 15791,
+      "waiver_cents": 0,
+      "posted_cents": 15187
+    },
+    {
+      "line_id": 522,
+      "service": "Custody",
+      "account": 50427,
+      "day": 101,
+      "list_cents": 6840,
+      "waiver_cents": 0,
+      "posted_cents": 13640
+    },
+    {
+      "line_id": 570,
+      "service": "Service",
+      "account": 5282,
+      "day": 303,
+      "list_cents": 17327,
+      "waiver_cents": 0,
+      "posted_cents": 15848
+    },
+    {
+      "line_id": 581,
+      "service": "Custody",
+      "account": 13301,
+      "day": 109,
+      "list_cents": 6104,
+      "waiver_cents": 0,
+      "posted_cents": 13124
+    },
+    {
+      "line_id": 629,
+      "service": "Service",
+      "account": 40404,
+      "day": 210,
+      "list_cents": 16295,
+      "waiver_cents": 0,
+      "posted_cents": 24812
+    },
+    {
+      "line_id": 651,
+      "service": "Custody",
+      "account": 56415,
+      "day": 88,
+      "list_cents": 21059,
+      "waiver_cents": 0,
+      "posted_cents": 22130
+    },
+    {
+      "line_id": 699,
+      "service": "Service",
+      "account": 11298,
+      "day": 17,
+      "list_cents": 13018,
+      "waiver_cents": 2994,
+      "posted_cents": 9041
+    },
+    {
+      "line_id": 710,
+      "service": "Service",
+      "account": 27268,
+      "day": 334,
+      "list_cents": 21383,
+      "waiver_cents": 0,
+      "posted_cents": 22932
+    },
+    {
+      "line_id": 758,
+      "service": "Processing",
+      "account": 54403,
+      "day": 211,
+      "list_cents": 13270,
+      "waiver_cents": 0,
+      "posted_cents": 16588
+    },
+    {
+      "line_id": 769,
+      "service": "Processing",
+      "account": 62317,
+      "day": 121,
+      "list_cents": 21259,
+      "waiver_cents": 0,
+      "posted_cents": 23478
+    },
+    {
+      "line_id": 791,
+      "service": "Service",
+      "account": 6283,
+      "day": 42,
+      "list_cents": 18046,
+      "waiver_cents": 0,
+      "posted_cents": 16814
+    },
+    {
+      "line_id": 817,
+      "service": "Wire",
+      "account": 17236,
+      "day": 214,
+      "list_cents": 8746,
+      "waiver_cents": 0,
+      "posted_cents": 12566
+    },
+    {
+      "line_id": 839,
+      "service": "Processing",
+      "account": 33462,
+      "day": 131,
+      "list_cents": 10381,
+      "waiver_cents": 0,
+      "posted_cents": 8630
+    },
+    {
+      "line_id": 850,
+      "service": "Processing",
+      "account": 41400,
+      "day": 309,
+      "list_cents": 8421,
+      "waiver_cents": 2357,
+      "posted_cents": 6828
+    },
+    {
+      "line_id": 898,
+      "service": "Wire",
+      "account": 68303,
+      "day": 170,
+      "list_cents": 13796,
+      "waiver_cents": 0,
+      "posted_cents": 13348
+    }
+  ]
+}
